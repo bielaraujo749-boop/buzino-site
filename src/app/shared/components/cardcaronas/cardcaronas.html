@@ -15,13 +15,11 @@
   }
 
   <ul class="card">
-    <!-- Data e Horário -->
     <li class="coluna-tempo">
       <h3>{{ opcoes.data }}</h3>
       <h3>{{ opcoes.horariop }}</h3>
     </li>
 
-    <!-- Origem e Destino -->
     <li class="coluna-rota">
       <div class="ponto-rota">
         <span class="cidade">Origem</span>
@@ -33,7 +31,6 @@
       </div>
     </li>
 
-    <!-- Informações Adicionais -->
     <li class="coluna-info">
       <div class="info-item">
         <span class="label">Motorista</span>
@@ -66,7 +63,15 @@
   </ul>
 
   @if (!modoVisualizacao) {
-    <button class="btn-reservar" (click)="onReservar()">Reservar</button>
+    <div class="acoes-card">
+      <button class="btn-reservar" (click)="onReservar()">
+        Reservar
+      </button>
+
+      <button class="btn-conversar" (click)="onConversar()">
+        Conversar
+      </button>
+    </div>
   }
 </section>
 
@@ -76,7 +81,7 @@
       <div class="modal-icone">✓</div>
       <h3>Reserva Efetuada!</h3>
       <p>
-        Sua solicitação para a carona de <strong>{{ opcoes.partida }}</strong> para 
+        Sua solicitação para a carona de <strong>{{ opcoes.partida }}</strong> para
         <strong>{{ opcoes.chegada }}</strong> foi enviada com sucesso ao motorista.
       </p>
       <button class="btn-fechar" (click)="fecharModal()">Entendido</button>

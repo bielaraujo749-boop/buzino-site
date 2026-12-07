@@ -1,0 +1,223 @@
+/* Estrutura geral */
+.chat-container {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+/* Cabeçalho */
+.chat-header {
+  background-color: #ffdf00;
+  padding: 25px 35px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.chat-title h1 {
+  color: #111;
+  margin: 0;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.chat-title p {
+  color: #333;
+  margin: 6px 0 0;
+}
+
+.btn-voltar {
+  background-color: #111;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Área principal */
+.chat-content {
+  max-width: 850px;
+  margin: auto;
+  background-color: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Informações do usuário */
+.conversation-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 20px;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  background-color: #ffdf00;
+  color: #111;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-info h2 {
+  font-size: 17px;
+  margin: 0 0 5px;
+}
+
+.user-info span {
+  color: #777;
+  font-size: 13px;
+}
+
+.status {
+  color: #238747;
+  font-size: 13px;
+}
+
+/* Informações da viagem */
+.trip-info {
+  background-color: #fffbea;
+  border: 1px solid #f2e5a0;
+  border-radius: 12px;
+  padding: 18px;
+  margin: 20px 0;
+}
+
+.trip-info h3 {
+  margin-top: 0;
+}
+
+.trip-info p {
+  font-size: 14px;
+}
+
+.free-ride {
+  color: #238747;
+  font-weight: bold;
+}
+
+/* Mensagens */
+.messages {
+  min-height: 220px;
+  padding: 15px 0;
+}
+
+.date-divider {
+  text-align: center;
+  color: #888;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.message {
+  max-width: 75%;
+  padding: 12px 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.message p {
+  margin: 0 0 7px;
+  font-size: 14px;
+}
+
+.message span {
+  display: block;
+  text-align: right;
+  font-size: 11px;
+  color: #777;
+}
+
+.received {
+  background-color: #f0f0f0;
+}
+
+.sent {
+  background-color: #ffdf00;
+  margin-left: auto;
+}
+
+/* Mensagens rápidas */
+.quick-messages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.quick-messages button {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+/* Campo de envio */
+.message-input {
+  display: flex;
+  gap: 10px;
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+}
+
+.message-input input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  outline: none;
+}
+
+.message-input button {
+  background-color: #ffdf00;
+  color: #111;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .chat-container {
+    padding: 12px;
+  }
+
+  .chat-header {
+    padding: 18px;
+  }
+
+  .chat-title h1 {
+    font-size: 22px;
+  }
+
+  .chat-content {
+    padding: 15px;
+  }
+
+  .status {
+    display: none;
+  }
+
+  .message {
+    max-width: 90%;
+  }
+}

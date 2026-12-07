@@ -14,12 +14,17 @@ export class Cardcaronas {
   @Input() modoVisualizacao: boolean = false;
 
   @Output() reservar = new EventEmitter<Opcoes>();
+  @Output() conversar = new EventEmitter<Opcoes>();
 
   exibirModalSucesso: boolean = false;
 
   onReservar(): void {
     this.reservar.emit(this.opcoes);
-    this.exibirModalSucesso = true; // Abre o modal ao clicar em reservar
+    this.exibirModalSucesso = true;
+  }
+
+  onConversar(): void {
+    this.conversar.emit(this.opcoes);
   }
 
   fecharModal(): void {
